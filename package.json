@@ -3,7 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "description": "Huddi monorepo",
-  "scripts": {},
+  "scripts": {
+      "dev": "pnpm --parallel --filter \"./apps/*\" dev"
+  },
   "author": "Akshay Sunil",
   "devEngines": {
     "packageManager": {
